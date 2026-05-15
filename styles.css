@@ -1,0 +1,73 @@
+* {
+  font-family: "montserrat", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  margin: 44px 0 144px 76px;
+}
+
+.cabecalho {
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 100%;
+  color: #000000;
+  cursor: pointer;
+  margin-right: 23px;
+}
+
+#botao-signup {
+  width: 130px;
+  height: 41px;
+  border-radius: 7px;
+  background-color: #6fbf44;
+  border: none;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 29px;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+img {
+  width: 500px;
+  height: 100%;
+  margin-left: 100px;
+  display: inline-block;
+}
+
+#titulo {
+  font-weight: 700;
+  font-size: 62px;
+  line-height: 82px;
+  color: #161a49;
+}
+
+.texto-exp {
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 100%;
+  color: #515151;
+  margin-top: 32px;
+  margin-bottom: 65px;
+}
+
+div {
+  display: inline-block;
+  margin-left: 50px;
+}
+
+#botao-learn{
+    background-color: transparent;
+    width: 100px;
+    height: 50px;
+    cursor: pointer;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 20px;
+    color: #6fbf44;
+    border: none;
+
+}
